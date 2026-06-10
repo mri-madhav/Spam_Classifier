@@ -1,0 +1,23 @@
+Spam Mail Classifier - Naive Bayes
+==================================
+
+Dataset rows: 5728
+Training rows: 4582
+Testing rows: 1146
+Accuracy: 0.9913
+
+Classification Report:
+              precision    recall  f1-score   support
+
+    not spam       0.99      1.00      0.99       872
+        spam       0.99      0.97      0.98       274
+
+    accuracy                           0.99      1146
+   macro avg       0.99      0.98      0.99      1146
+weighted avg       0.99      0.99      0.99      1146
+
+Confusion Matrix:
+[[true_not_spam false_spam]
+ [false_not_spam true_spam]]
+[[870   2]
+ [  8 266]]
