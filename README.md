@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spam Mail Classifier
 
 This project uses a **Multinomial Naive Bayes** model to classify emails as spam or not spam.
@@ -74,3 +75,6 @@ After training, the program creates:
 - `model_metrics.txt`
 
 Open `model_metrics.txt` to see the model accuracy and evaluation report.
+=======
+# Spam_Classifier
+>>>>>>> 29e6c76086b9fc9207f9fff020fcffab70254ad7
